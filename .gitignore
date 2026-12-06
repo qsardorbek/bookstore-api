@@ -4,3 +4,28 @@ __pycache__
 migrations_*
 *.db
 *.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env.*
+!.env.example
+
+# Local data and logs
+*.sqlite3
+*.log
+
+# Editors / OS
+.idea/
+.vscode/
+*.save
+.DS_Store
+Thumbs.db
